@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="BackendCodeEditorMiscSettings">
+    <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
+    <option name="/Default/Housekeeping/GlobalSettingsUpgraded/IsUpgraded/@EntryValue" value="true" type="bool" />
+    <option name="/Default/RiderDebugger/RiderRestoreDecompile/RestoreDecompileSetting/@EntryValue" value="false" type="bool" />
+  </component>
+  <component name="CMakePresetLoader"><![CDATA[{
+  "useNewFormat": true
+}]]></component>
+  <component name="CMakeProjectFlavorService">
+    <option name="flavorId" value="CMakePlainProjectFlavor" />
+  </component>
+  <component name="CMakeReloadState">
+    <option name="reloaded" value="true" />
+  </component>
+  <component name="CMakeRunConfigurationManager">
+    <generated>
+      <config projectName="Intersection_of_Two_Intervals" targetName="Intersection_of_Two_Intervals" />
+    </generated>
+  </component>
+  <component name="CMakeSettings">
+    <configurations>
+      <configuration PROFILE_NAME="Debug" ENABLED="true" CONFIG_NAME="Debug" />
+    </configurations>
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="f17367c8-190d-4aba-8ae8-1f7b2ee8583b" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../Arithmetic/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Arithmetic/.idea/Arithmetic.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Arithmetic/.idea/editor.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Arithmetic/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Arithmetic/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Arithmetic/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Conditional-Count/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Conditional-Count/.idea/.name" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Conditional-Count/.idea/Conditional-Count.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Conditional-Count/.idea/editor.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Conditional-Count/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Conditional-Count/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Conditional-Count/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Constrained-Maximum/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Constrained-Maximum/.idea/Constrained-Maximum.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Constrained-Maximum/.idea/editor.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Constrained-Maximum/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Constrained-Maximum/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Constrained-Maximum/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Find the Maximum of 10/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Find the Maximum of 10/.idea/.name" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Find the Maximum of 10/.idea/Find the Maximum of 10.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Find the Maximum of 10/.idea/editor.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Find the Maximum of 10/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Find the Maximum of 10/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Find the Maximum of 10/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Sort-3-Numbers/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Sort-3-Numbers/.idea/.name" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Sort-3-Numbers/.idea/Sort-3-Numbers.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Sort-3-Numbers/.idea/editor.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Sort-3-Numbers/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Sort-3-Numbers/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Sort-3-Numbers/.idea/vcs.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="ExecutionTargetManager" SELECTED_TARGET="CMakeBuildProfile:Debug" />
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "sohila55"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/sohila55/awesome-basics.git",
+    "accountId": "4b56f17e-ee09-4206-bb00-e9fa365233fa"
+  }
+}]]></component>
+  <component name="ProjectApplicationVersion">
+    <option name="ide" value="CLion" />
+    <option name="majorVersion" value="2025" />
+    <option name="minorVersion" value="1.2" />
+    <option name="productBranch" value="Classic" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 1
+}]]></component>
+  <component name="ProjectId" id="3HXnKhnUZLpwwto3IZSrQxzujfe" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "CMake Application.Intersection_of_Two_Intervals.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.RadMigrateCodeStyle": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.west.config.association.type.startup.service": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "D:/Basic-Programming/Programming/Basics/06-selection/Intersection of Two Intervals/main.cpp",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration default="true" type="CLionExternalRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true">
+      <method v="2">
+        <option name="CLION.EXTERNAL.BUILD" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Intersection_of_Two_Intervals" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="Intersection_of_Two_Intervals" TARGET_NAME="Intersection_of_Two_Intervals" CONFIG_NAME="Debug" RUN_TARGET_PROJECT_NAME="Intersection_of_Two_Intervals" RUN_TARGET_NAME="Intersection_of_Two_Intervals">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="f17367c8-190d-4aba-8ae8-1f7b2ee8583b" name="Changes" comment="" />
+      <created>1786023219312</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1786023219312</updated>
+      <workItem from="1786023220645" duration="5376000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VCPKGProject">
+    <isAutomaticCheckingOnLaunch value="false" />
+    <isAutomaticFoundErrors value="true" />
+    <isAutomaticReloadCMake value="true" />
+  </component>
+</project>
